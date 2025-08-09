@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/codearena-react-frontend/static/css/main.5378329d.css",
+    "main.js": "/codearena-react-frontend/static/js/main.92ae4084.js",
+    "static/js/453.517282f8.chunk.js": "/codearena-react-frontend/static/js/453.517282f8.chunk.js",
+    "index.html": "/codearena-react-frontend/index.html",
+    "main.5378329d.css.map": "/codearena-react-frontend/static/css/main.5378329d.css.map",
+    "main.92ae4084.js.map": "/codearena-react-frontend/static/js/main.92ae4084.js.map",
+    "453.517282f8.chunk.js.map": "/codearena-react-frontend/static/js/453.517282f8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5378329d.css",
+    "static/js/main.92ae4084.js"
+  ]
+}
